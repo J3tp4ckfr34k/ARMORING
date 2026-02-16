@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "armoring",
+	"version": "${version}",
+	"name": "Armoring",
+	"description": "Fine, I'll do it myself...",
+	"authors": [
+		"Jezzco"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "lol no"
+	},
+	"license": "MIT",
+	"icon": "assets/armoring/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"jezz.armoring.Armoring"
+		],
+		"fabric-datagen": [
+			"jezz.armoring.ArmoringDataGenerator"
+		],
+		"client": [
+			"jezz.armoring.ArmoringClient"
+		]
+	},
+	"mixins": [
+		"armoring.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
